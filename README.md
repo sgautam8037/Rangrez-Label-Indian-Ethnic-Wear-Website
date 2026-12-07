@@ -13,15 +13,6 @@ The website includes:
 - Shared navigation, newsletter sections, and footer links across the
   collection pages.
 - Responsive layouts for desktop, tablet, and mobile screen sizes.
-Project structure
-Keep the following files together in the same directory:
-rangrez-label/
-├── index.html        # Home page
-├── men.html          # Men's collection
-├── women.html        # Women's collection
-├── accessories.html  # Accessories collection
-├── style.css         # Shared styles for all pages
-└── README.md         # Project documentation
 Getting started
 No build tools, package manager, or server-side setup are required.
 1. Download or clone the project.
